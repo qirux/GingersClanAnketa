@@ -1,0 +1,4 @@
+aiogram
+aiohttp
+asyncio
+os
